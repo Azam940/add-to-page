@@ -5,11 +5,10 @@
     }
 
     header {
-      background: url("https://img.freepik.com/free-photo/assorted-vegetables-herbs-with-copy-space_23-2147964862.jpg") center/cover no-repeat;
+      background: url("./shop.png") center/cover no-repeat;
       padding: 80px 20px;
       color: white;
       font-size: 40px;
-      font-weight: bold;
     }
 
     .container {
