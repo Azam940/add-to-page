@@ -6,7 +6,7 @@ function renderCart() {
     container.innerHTML = "";
 
     if (wishlist.length === 0) {
-        container.innerHTML = "<p style='grid-column: 1/-1; text-align:center;'>Cart bo'sh 🛍️</p>";
+        container.innerHTML = "<p style='grid-column: 1/-1; text-align:center;'>Cart bo'sh </p>";
         totalElement.textContent = "Total: $0";
         return;
     }

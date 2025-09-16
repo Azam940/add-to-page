@@ -16,7 +16,7 @@ function truncateText(text, maxLength) {
 }
 
 fetchData().then(carts => {
-    carts.slice(0, 16).map(item => {
+    carts.slice(0, 15).map(item => {
         const card = document.createElement('div');
         card.classList.add('product_cart');
 
